@@ -1,0 +1,42 @@
+.app {
+  min-height: 100vh;
+  background-color: #f5f7fb;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.nav-link.active {
+  color: #fff !important;
+  font-weight: 600;
+}
+
+.inicio-card {
+  max-width: 800px;
+  background-color: #eef4ff;
+}
+
+.course-card {
+  border: 0;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem rgba(30, 41, 59, 0.12) !important;
+}
+
+.price {
+  color: #1d4ed8;
+  font-weight: 700;
+}
+
+.empty-state {
+  border: 2px dashed #cbd5e1;
+  border-radius: 1rem;
+  background: white;
+}
